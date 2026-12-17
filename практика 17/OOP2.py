@@ -9,10 +9,10 @@ class Monster:
         print(f"DMG: {self.dmg}")
 
 
-# Считываем входные данные  первого монстра
+# Считываем входные данные 1 монстра
 name1, hp1, dmg1 = input().split()
 m1 = Monster(name1, int(hp1), int(dmg1))
 
-# Считываем входные данные  второго монстра
+# Считываем входные данные 2 монстра
 name2, hp2, dmg2 = input().split()
 m2 = Monster(name2, int(hp2), int(dmg2))
