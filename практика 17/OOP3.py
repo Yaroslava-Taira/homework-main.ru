@@ -28,7 +28,7 @@ while m1.hp > 0 and m2.hp > 0:
         print(f"Победил {m1.name}!")
         break
 
-    # ответный ход 2 монстра
+    # ответный удар 2 монстра
     m1.hp = max(0, m1.hp - m2.dmg)
     print(f"{m2.name} наносит удар!")
     print(f"У {m1.name} осталось {m1.hp} HP")
