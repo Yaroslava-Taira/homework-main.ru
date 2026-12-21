@@ -15,4 +15,10 @@ print(type(g))
 h = {7, 8, 9}
 print(type(h))
 i = None
-print(type(i))
+print(type(i)) 
+# Вывод: <class 'bool'>
+# <class 'list'>
+# <class 'tuple'>
+# <class 'dict'>
+# <class 'set'>
+# <class 'NoneType'>
