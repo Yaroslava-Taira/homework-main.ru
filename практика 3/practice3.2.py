@@ -10,11 +10,11 @@ my_tuple = (1,2,3)
 print(my_tuple)
 my_tuple[0] = 100
 print(my_tuple)
-# неизменяемый, поэтому выходит ошибка TypeError: 'tuple' object does not support item assignment
+#неизменяемый, поэтому выходит ошибка TypeError: 'tuple' object does not support item assignment
 
 # строка
 my_string = "cat"
 print(my_string)
 my_string[0] = "b"
 print(my_string)
-# неизменяемый, поэтому выходит ошибка TypeError: 'string' object does not support item assignment
+#неизменяемый, поэтому выходит ошибка TypeError: 'string' object does not support item assignment
