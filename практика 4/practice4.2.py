@@ -1,0 +1,13 @@
+import math
+x1 = float(input("Введите x1: "))
+y1 = float(input("Введите y1: "))
+x2 = float(input("Введите x2: "))
+y2 = float(input("Введите y2: "))
+
+distance = math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2)
+print(distance)
+# Вывод: Введите x1: 20
+# Введите y1: 10
+# Введите x2: 20
+# Введите y2: 15
+# 5.0
